@@ -147,7 +147,8 @@ a:not([class]):hover {
   color: var(--color-bg);
 }
 
-.preload-transitions * {
+/* avoids color transitions lagging behind while JS flips data-theme */
+[data-preload-transitions] * {
   transition: none !important;
 }
 

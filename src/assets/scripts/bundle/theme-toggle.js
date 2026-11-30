@@ -77,7 +77,14 @@ function setPreference() {
 }
 
 function reflectPreference() {
-  document.firstElementChild.setAttribute('data-theme', theme.value);
+  const root = document.firstElementChild;
+  root.setAttribute('data-preload-transitions', '');
+  root.setAttribute('data-theme', theme.value);
+  requestAnimationFrame(() => {
+    requestAnimationFrame(() => {
+      root.removeAttribute('data-preload-transitions');
+    });
+  });
 }
 
 function updateMetaThemeColor() {
