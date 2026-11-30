@@ -14,7 +14,8 @@ permalink: 'blog/{% if pagination.pageNumber >=1 %}page-{{ pagination.pageNumber
       <h1 class="text-center text-theme-light">{{ title }}</h1>
     </div>
 
-    {% svg "divider/edgy", null, "divider" %}
+  {% svgKeys { "src": "divider/edgy", "className": "divider" } %}
+
   </header>
 
   <div class="region flow prose" style="--region-space-top: var(--space-xl-2xl)">
