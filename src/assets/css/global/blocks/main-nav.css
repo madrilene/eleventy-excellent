@@ -100,7 +100,7 @@ body:has([data-drawer-toggle][aria-expanded='true']) {
 
   block-size: var(--icon-size);
   color: var(--icon-color);
-  stroke-width: var(--stroke-width);
+  stroke-width: var(--stroke-width-icons);
 }
 
 .mainnav [aria-expanded='true'] svg {
