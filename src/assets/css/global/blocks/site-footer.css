@@ -6,6 +6,10 @@
   --cluster-vertical-alignment: baseline;
 }
 
+.site-footer .brand .button {
+  --button-selected-decoration-color: transparent;
+}
+
 .site-footer .creator a:hover {
   color: transparent;
   background-image: var(--gradient-rainbow);
