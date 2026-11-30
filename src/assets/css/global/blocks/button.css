@@ -14,7 +14,9 @@
   --button-selected-border-color: var(--button-selected-bg);
   --button-radius: var(--border-radius-small);
   --button-gap: var(--space-xs);
-  --button-padding: var(--space-s) var(--space-m);
+  --button-block-padding: var(--space-s);
+  --button-inline-padding: var(--space-m);
+  --button-padding: var(--button-block-padding) var(--button-inline-padding);
   --button-font-family: var(--font-body);
   --button-font-weight: var(--font-regular);
   --button-font-size: var(--size-step-0);
@@ -28,9 +30,8 @@
   --button-selected-decoration-color: transparent;
   --button-decoration-thickness: var(--stroke-width);
   --button-underline-offset: var(--underline-offset);
-
+  --button-focus-color: var(--button-bg);
   --focus-color: var(--button-focus-color);
-  --button-focus-color: currentColor;
 
   display: inline-flex;
   align-items: center;
@@ -98,6 +99,7 @@
   --button-hover-color: var(--button-color);
   --button-hover-border-color: var(--button-border-color);
   --button-selected-border-color: var(--color-text);
+  --button-focus-color: var(--button-color);
 }
 
 /* Text / text-underline: underline via decoration-color (never removed) */
@@ -109,11 +111,13 @@
   --button-border-color: transparent;
   --button-color: var(--color-text);
   --button-hover-color: var(--color-text);
-  --button-padding: var(--space-xs) var(--space-2xs);
+  --button-block-padding: var(--space-xs);
+  --button-inline-padding: var(--space-2xs);
   --button-radius: var(--border-radius-medium);
   --button-decoration-line: underline;
   --button-hover-decoration-color: var(--color-mid);
   --button-selected-decoration-color: var(--color-text);
+  --button-focus-color: var(--button-color);
 }
 
 .button[data-button-variant='text'] {
@@ -128,14 +132,16 @@
 .button[data-button-size='small'] {
   --button-radius: var(--border-radius-small);
   --button-font-size: var(--size-step-min-2);
-  --button-padding: var(--space-xs) var(--space-s);
+  --button-block-padding: var(--space-xs);
+  --button-inline-padding: var(--space-s);
   --button-text-transform: uppercase;
   --button-tracking: var(--tracking-wide);
 }
 
 .button[data-button-size='large'] {
   --button-font-size: var(--size-step-1);
-  --button-padding: var(--space-m) var(--space-l);
+  --button-block-padding: var(--space-m);
+  --button-inline-padding: var(--space-l);
   --button-font-weight: var(--font-bold);
 }
 /* Radius steps */
@@ -149,7 +155,7 @@
 
 /* icon only */
 .button[data-button-icon] {
-  --button-padding: var(--space-2xs);
+  --button-padding: calc(var(--button-block-padding) / 1.5);
   aspect-ratio: 1;
   display: inline-grid;
   place-items: center;
@@ -161,6 +167,7 @@
   --button-color: var(--color-text);
   --button-hover-color: var(--color-primary);
   --button-radius: 50%;
+  --button-focus-color: var(--button-color);
 }
 
 /* states: disabled, selected, hover */
@@ -175,7 +182,6 @@
 .button[aria-current='page'],
 .button[aria-pressed='true'],
 .button[data-state='active'] {
-  --button-focus-color: var(--button-selected-bg);
   background: var(--button-selected-bg);
   color: var(--button-selected-color);
   text-decoration-color: var(--button-selected-decoration-color);
