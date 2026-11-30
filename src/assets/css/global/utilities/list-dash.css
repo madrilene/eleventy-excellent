@@ -1,0 +1,7 @@
+.list-dash {
+  padding-inline-start: 1.3ch;
+}
+.list-dash > li::marker {
+  color: var(--color-primary);
+  content: '– ';
+}

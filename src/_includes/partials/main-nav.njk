@@ -16,7 +16,7 @@
           >
             <span>{{ item.text }}</span> {% svg "misc/chev-down" %}
           </button>
-          <ul class="nav-sublist | cluster" id="mainnav-{{ loop.index }}-sub">
+          <ul class="nav-sublist | cluster list-dash" id="mainnav-{{ loop.index }}-sub">
             {% for subitem in item.submenu %}
               <li>
                 <a
@@ -59,21 +59,28 @@
   <!-- see also: https://kittygiraudel.com/2022/09/30/templating-in-html/ -->
 
   <template id="burger-template">
-    <button data-drawer-toggle class="cluster" type="button" aria-expanded="false" aria-controls="mainnav">
+    <button
+      class="button"
+      data-button-variant="text"
+      data-drawer-toggle
+      type="button"
+      aria-expanded="false"
+      aria-controls="mainnav"
+    >
       <span>{{ meta.navigation.navLabel }}</span>
 
       <svg
         width="1em"
         height="1em"
-        viewBox="0 0 24 24"
+        viewBox="0 0 12 12"
         fill="none"
         stroke="currentColor"
-        stroke-width="2"
+        stroke-width="var(--stroke-width)"
         stroke-linecap="round"
         stroke-linejoin="round"
       >
-        <path d="M5 12h14" />
-        <path d="M12 5v14" />
+        <path d="M1.5 6h9" />
+        <path d="M6 1.5v9" />
       </svg>
     </button>
   </template>

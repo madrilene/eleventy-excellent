@@ -1,12 +1,12 @@
 <svg
   width="1em"
   height="1em"
-  viewBox="0 0 24 24"
+  viewBox="0 0 12 12"
   fill="none"
   stroke="currentColor"
   stroke-width="var(--stroke-width-icons)"
   stroke-linecap="round"
   stroke-linejoin="round"
 >
-  <path d="m6 9 6 6 6-6" />
+  <path d="m1.5 3.75 4.5 4.5 4.5-4.5" />
 </svg>

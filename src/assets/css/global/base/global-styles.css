@@ -73,6 +73,7 @@ svg {
   block-size: 0.6lh;
   inline-size: auto;
   flex: none;
+  stroke-width: var(--stroke-width);
 }
 
 b,
