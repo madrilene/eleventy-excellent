@@ -46,7 +46,7 @@
     "autoprefixer": "^10.7.1",
     "colorjs.io": "^0.7.1",
     "cross-env": "^10.1.0",
-    "cssnano": "^9.9.0",
+    "cssnano": "^10.1.1",
     "dayjs": "^1.11.23",
     "dotenv": "^18.0.10",
     "esbuild": "^0.28.2",
