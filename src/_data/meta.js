@@ -110,6 +110,12 @@ export const tests = {
     globalIgnore: []
   }
 };
+export const htmlMinify = {
+  // 'all' | 'customPaths' | 'off' (production builds)
+  mode: 'all',
+  customPaths: ['/']
+};
+
 export const viewRepo = {
   // this is for the view/edit on github link. The value in the package.json will be pulled in.
   allow: true,
